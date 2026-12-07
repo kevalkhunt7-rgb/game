@@ -5,7 +5,7 @@ import hitSound1 from '../assets/sec sound.mp3';
 import hitSound2 from '../assets/teri maka.mp3';
 // Cropped head from your reference image (transparent PNG). If the file is
 // missing or fails to load, the vector face below is used as a fallback.
-import headPhoto from '../assets/head.png';
+import headPhoto from "../assets/HEAD.jpg";
 
 export default function MosquitoGame({
   className = 'h-screen w-screen',
